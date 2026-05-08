@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Vehículos - Ejercicio 1 y 2</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">Sistema de Gestión de Vehículos</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Registro de Vehículos</h1>
+        
+        <!-- Formulario para ingreso de datos -->
+        <div class="row">
+            <div class="col-md-6">
+                <div class="panel panel-primary">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">Ingrese los Datos del Vehículo</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form id="formCoche">
+                            <div class="form-group">
+                                <label for="marca">Marca:</label>
+                                <input type="text" class="form-control" id="marca" placeholder="Ej: Toyota" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="modelo">Modelo:</label>
+                                <input type="text" class="form-control" id="modelo" placeholder="Ej: Corolla" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="ano">Año:</label>
+                                <input type="number" class="form-control" id="ano" placeholder="Ej: 2015" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="color">Color:</label>
+                                <input type="text" class="form-control" id="color" placeholder="Ej: Rojo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="estado">Estado:</label>
+                                <select class="form-control" id="estado" required>
+                                    <option value="">Seleccione un estado</option>
+                                    <option value="Excelente">Excelente</option>
+                                    <option value="Bueno">Bueno</option>
+                                    <option value="Regular">Regular</option>
+                                    <option value="Pobre">Pobre</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="precio">Precio (en $):</label>
+                                <input type="number" class="form-control" id="precio" placeholder="Ej: 15000" required>
+                            </div>
+                            <button type="submit" class="btn btn-success btn-lg btn-block">
+                                <span class="glyphicon glyphicon-ok"></span> Registrar Vehículo
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Área de visualización de datos -->
+            <div class="col-md-6">
+                <div id="resultContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

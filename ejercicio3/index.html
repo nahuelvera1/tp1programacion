@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos - Ejercicio 3</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">Sistema de Gestión de Productos</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Registrador de Productos</h1>
+        
+        <div class="row">
+            <!-- Formulario -->
+            <div class="col-md-5">
+                <div class="panel panel-info">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">Ingrese los Datos del Producto</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form id="formProducto">
+                            <div class="form-group">
+                                <label for="nombre">Nombre del Producto:</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Ej: Laptop" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="marca">Marca:</label>
+                                <input type="text" class="form-control" id="marca" placeholder="Ej: Dell" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="precio">Precio Original ($):</label>
+                                <input type="number" class="form-control" id="precio" placeholder="Ej: 1000" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="descuento">Porcentaje de Descuento (%):</label>
+                                <input type="number" class="form-control" id="descuento" placeholder="Ej: 20" min="0" max="100" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="descripcion">Descripción:</label>
+                                <textarea class="form-control" id="descripcion" rows="4" placeholder="Ingrese una descripción del producto" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-info btn-lg btn-block">
+                                <span class="glyphicon glyphicon-plus"></span> Agregar Producto
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resultado -->
+            <div class="col-md-7">
+                <div id="resultContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

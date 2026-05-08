@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Práctico - Índice Principal</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container-main {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        .ejercicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card-ejercicio {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            transform: translateY(0);
+        }
+
+        .card-ejercicio:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-header-ejercicio {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-numero {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .card-titulo {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .card-body-ejercicio {
+            padding: 20px;
+        }
+
+        .card-descripcion {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            min-height: 60px;
+        }
+
+        .card-features {
+            margin-bottom: 15px;
+            font-size: 13px;
+        }
+
+        .feature {
+            padding: 5px 0;
+            color: #666;
+        }
+
+        .feature::before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .btn-ejercicio {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-ejercicio:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            transform: scale(1.02);
+            text-decoration: none;
+        }
+
+        .footer-main {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+
+        .footer-main p {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .header p {
+                font-size: 16px;
+            }
+
+            .ejercicios-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+        }
+
+        .badge-oficial {
+            display: inline-block;
+            background-color: #f39c12;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        .ejercicio-especial {
+            border: 2px solid #f39c12;
+        }
+
+        .ejercicio-especial .card-header-ejercicio {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+        }
+
+        .icon-ejercicio {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-main">
+        <div class="header">
+            <h1>📚 Trabajo Práctico de Programación</h1>
+            <p>Sistema completo de 8 ejercicios con POO, JavaScript y Bootstrap</p>
+        </div>
+
+        <div class="ejercicios-grid">
+            <!-- Ejercicio 1-2 -->
+            <div class="card-ejercicio">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">🚗</div>
+                    <div class="card-numero">1-2</div>
+                    <h3 class="card-titulo">Gestión de Vehículos</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Sistema de registro de autos con cálculo automático de antigüedad.</p>
+                    <div class="card-features">
+                        <div class="feature">Clase Coche con 6 propiedades</div>
+                        <div class="feature">Método calcEdad()</div>
+                        <div class="feature">Tarjeta Bootstrap responsiva</div>
+                    </div>
+                    <a href="ejercicio1_2/index.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ejercicio 3 -->
+            <div class="card-ejercicio">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">🛒</div>
+                    <div class="card-numero">3</div>
+                    <h3 class="card-titulo">Gestión de Productos</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Aplicación para gestionar productos con cálculo de descuentos automático.</p>
+                    <div class="card-features">
+                        <div class="feature">Clase Producto</div>
+                        <div class="feature">Método CalcularDescuento()</div>
+                        <div class="feature">Formateo de moneda</div>
+                    </div>
+                    <a href="ejercicio3/index.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ejercicio 4-5 -->
+            <div class="card-ejercicio">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">👨‍💼</div>
+                    <div class="card-numero">4-5</div>
+                    <h3 class="card-titulo">Gestión de Empleados</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Sistema completo para gestionar empleados y calcular salarios mensuales.</p>
+                    <div class="card-features">
+                        <div class="feature">Clase Empleado</div>
+                        <div class="feature">Array dinámico de empleados</div>
+                        <div class="feature">Tabla Bootstrap con datos</div>
+                    </div>
+                    <a href="ejercicio4_5/index.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ejercicio 6 -->
+            <div class="card-ejercicio">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">📖</div>
+                    <div class="card-numero">6</div>
+                    <h3 class="card-titulo">Biblioteca</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Catálogo de libros con listas desordenadas y gestión dinámica.</p>
+                    <div class="card-features">
+                        <div class="feature">Clase Libro</div>
+                        <div class="feature">Listas &lt;ul&gt; estilizadas</div>
+                        <div class="feature">Libros precargados</div>
+                    </div>
+                    <a href="ejercicio6/index.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ejercicio 7 -->
+            <div class="card-ejercicio">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">🗾</div>
+                    <div class="card-numero">7</div>
+                    <h3 class="card-titulo">Ciudades de Japón</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Guía turística de 6 ciudades japonesas en cards Bootstrap responsivas.</p>
+                    <div class="card-features">
+                        <div class="feature">6 ciudades reales</div>
+                        <div class="feature">Cards 3 columnas</div>
+                        <div class="feature">Diseño responsive</div>
+                    </div>
+                    <a href="ejercicio7/index.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ejercicio 8 -->
+            <div class="card-ejercicio ejercicio-especial">
+                <div class="card-header-ejercicio">
+                    <div class="icon-ejercicio">📞</div>
+                    <div class="card-numero">8 <span class="badge-oficial">FINAL</span></div>
+                    <h3 class="card-titulo">Agenda Telefónica</h3>
+                </div>
+                <div class="card-body-ejercicio">
+                    <p class="card-descripcion">Sistema completo de 2 páginas con login y gestión de contactos.</p>
+                    <div class="card-features">
+                        <div class="feature">Sistema de autenticación</div>
+                        <div class="feature">Clases Usuario y Contacto</div>
+                        <div class="feature">Tabla dinámica de contactos</div>
+                    </div>
+                    <a href="ejercicio8/login.html" class="btn-ejercicio">
+                        Abrir Aplicación ➜
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-main">
+            <p><strong>Información del Proyecto</strong></p>
+            <p>Tecnologías: HTML5 • CSS3 • JavaScript ES6 • Bootstrap 3.3.7</p>
+            
+        </div>
+    </div>
+</body>
+</html>

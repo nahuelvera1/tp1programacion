@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca - Ejercicio 6</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">Sistema de Gestión de Biblioteca</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Catálogo de Libros</h1>
+        
+        <div class="row">
+            <!-- Formulario para agregar libros -->
+            <div class="col-md-5">
+                <div class="panel panel-warning">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">
+                            <span class="glyphicon glyphicon-plus"></span> Agregar Nuevo Libro
+                        </h3>
+                    </div>
+                    <div class="panel-body">
+                        <form id="formLibro">
+                            <div class="form-group">
+                                <label for="titulo">Título:</label>
+                                <input type="text" class="form-control" id="titulo" placeholder="Ej: El Quijote" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="autor">Autor:</label>
+                                <input type="text" class="form-control" id="autor" placeholder="Ej: Miguel de Cervantes" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="genero">Género:</label>
+                                <select class="form-control" id="genero" required>
+                                    <option value="">Seleccione un género</option>
+                                    <option value="Ficción">Ficción</option>
+                                    <option value="No Ficción">No Ficción</option>
+                                    <option value="Ciencia Ficción">Ciencia Ficción</option>
+                                    <option value="Fantasía">Fantasía</option>
+                                    <option value="Misterio">Misterio</option>
+                                    <option value="Romance">Romance</option>
+                                    <option value="Terror">Terror</option>
+                                    <option value="Aventura">Aventura</option>
+                                    <option value="Educativo">Educativo</option>
+                                    <option value="Poesía">Poesía</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="año">Año de Publicación:</label>
+                                <input type="number" class="form-control" id="año" placeholder="Ej: 2020" required>
+                            </div>
+                            <button type="submit" class="btn btn-warning btn-lg btn-block">
+                                <span class="glyphicon glyphicon-plus"></span> Agregar Libro
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visualización de libros -->
+            <div class="col-md-7">
+                <div class="panel panel-primary">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">
+                            <span class="glyphicon glyphicon-list"></span> Libros en la Biblioteca
+                        </h3>
+                    </div>
+                    <div class="panel-body">
+                        <div id="librosList"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
